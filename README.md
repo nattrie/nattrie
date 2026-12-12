@@ -4,7 +4,7 @@
 
 
 
-![image](https://64.media.tumblr.com/69224c932727a09c05a55efd9d63da64/1d7dff280dffe7e9-1b/s75x75_c1/22c8c3b4c1b2e7b5968ed4211fc2743b23245ec7.gifv)  ㅤ[dni](https://rentry.co/donotinterestin)  ㅤ[byi](https://rentry.co/b4uinteresting) ㅤ[ata](https://nattrie.atabook.org/) ㅤ[straw](https://nattrie.straw.page/) ㅤ[zyo.lol](https://zyo.lol/nattrie)
+![image](https://64.media.tumblr.com/acf3f21e78b710bf26de3d1011fd1a91/3759ddfb5b151c74-1f/s75x75_c1/3ca7acd35bb109613bd083964faf9831ac207020.gifv)  ㅤ[dni](https://rentry.co/donotinterestin)  ㅤ[byi](https://rentry.co/b4uinteresting) ㅤ[ata](https://nattrie.atabook.org/) ㅤ[straw](https://nattrie.straw.page/) ㅤ[zyo.lol](https://zyo.lol/nattrie)
 
 
 
