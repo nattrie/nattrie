@@ -6,20 +6,27 @@
 
 ![image](https://64.media.tumblr.com/69224c932727a09c05a55efd9d63da64/1d7dff280dffe7e9-1b/s75x75_c1/22c8c3b4c1b2e7b5968ed4211fc2743b23245ec7.gifv)  ㅤ[dni](https://rentry.co/donotinterestin)  ㅤ[byi](https://rentry.co/b4uinteresting) ㅤ[ata](https://nattrie.atabook.org/) ㅤ[straw](https://nattrie.straw.page/) ㅤ[zyo.lol](https://zyo.lol/nattrie)
 
- ㅤ
- <img src="https://64.media.tumblr.com/b0a238e5f273870b1650c32a8b8000f7/2e4b45c7513b3f80-a9/s400x600/8651d4817955f35ab2697324e4c1fbea3a7b9b26.pnj" width="300">
 
+
+ ㅤ
+ <img src="https://yt3.ggpht.com/Fewd2dHt_L7v7oyY6I9IkmCNNGx-ZGozSl-Bu_UPXAQiClaw68cAhPHFbWf2fVD2q6kKQJepGW5Ivg=s800-nd-v1-rwa" width="300">
 
 
 
 <details>
-<summary style="font-weight:600; color:#4db6ac; cursor:pointer;">⠀☆⠀ㅤ</summary>
+<summary style="font-weight:600; color:#4db6ac; cursor:pointer;">⠀ ㅤ⠀ㅤ</summary>
+ ㅤ
+
+![image](https://64.media.tumblr.com/3b4e35a400db63ff8c31c2b4b86e4292/a7c14f6316f1dc85-31/s250x400/3fcc05375b3654c3eb01f25f13159e654e641fbe.pnj)
+
+
+
 
 
 <p align="center">
-${{\color{#93A3FA}\texttt{call me nattrie or akebono}}}$<br>
+${{\color{#bec1c6}\texttt{call me nattrie, lacie or akebono}}}$<br>
 
 <p align="center">
-${{\color{#93A3FA}\texttt{any pronouns idm}}}$<br>
+${{\color{#bec1c6}\texttt{agender | she or any pronouns idm}}}$<br>
 
 
