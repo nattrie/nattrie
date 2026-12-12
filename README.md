@@ -4,12 +4,12 @@
 
 
 
-![image](https://64.media.tumblr.com/acf3f21e78b710bf26de3d1011fd1a91/3759ddfb5b151c74-1f/s75x75_c1/3ca7acd35bb109613bd083964faf9831ac207020.gifv)  ㅤ[dni](https://rentry.co/donotinterestin)  ㅤ[byi](https://rentry.co/b4uinteresting) ㅤ[ata](https://nattrie.atabook.org/) ㅤ[straw](https://nattrie.straw.page/) ㅤ[zyo.lol](https://zyo.lol/nattrie)
+![image](https://64.media.tumblr.com/acf3f21e78b710bf26de3d1011fd1a91/3759ddfb5b151c74-1f/s75x75_c1/3ca7acd35bb109613bd083964faf9831ac207020.gifv)  ㅤ[dni](https://rentry.co/donotinterestin)  ㅤ[byi](https://rentry.co/b4uinteresting) ㅤ[ata](https://nattrie.atabook.org/)
 
 
 
  ㅤ
- <img src="https://yt3.ggpht.com/Fewd2dHt_L7v7oyY6I9IkmCNNGx-ZGozSl-Bu_UPXAQiClaw68cAhPHFbWf2fVD2q6kKQJepGW5Ivg=s800-nd-v1-rwa" width="300">
+ <img src="https://yt3.ggpht.com/Fewd2dHt_L7v7oyY6I9IkmCNNGx-ZGozSl-Bu_UPXAQiClaw68cAhPHFbWf2fVD2q6kKQJepGW5Ivg=s800-nd-v1-rwa" width="250">
 
 
 
