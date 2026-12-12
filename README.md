@@ -11,22 +11,15 @@
 
 
 
-<table width="450" border="1" cellpadding="10" cellspacing="0" align="center">
-<tr>
-<td>
 
 <details>
 <summary style="font-weight:600; color:#4db6ac; cursor:pointer;">⠀☆⠀ㅤ</summary>
 
 
 <p align="center">
-${{\color{#93A3FA}\texttt{I've lost interest in communicating.}}}$<br>
+${{\color{#93A3FA}\texttt{call me nattrie or akebono}}}$<br>
 
 <p align="center">
-${{\color{#93A3FA}\texttt{Therefore, I may not respond.}}}$<br>
+${{\color{#93A3FA}\texttt{any pronouns idm}}}$<br>
 
-<p align="center">
-${{\color{#93A3FA}\texttt{Afk usually cuz busy}}}$<br>
 
-<p align="center">
-${{\color{#93A3FA}\texttt{If u want to talk w me , pls whisper!}}}$<br>
