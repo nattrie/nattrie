@@ -1,6 +1,6 @@
 <div align="center">
 
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31swni6knt4r5rizrnkx2okov4ti&cover_image=true&theme=natemoo-re&show_offline=true&background_color=ffffff&interchange=false&profanity=false&hide_remaster=false&bar_color=ffe5ee&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31swni6knt4r5rizrnkx2okov4ti&cover_image=true&theme=novatorem&show_offline=false&background_color=ffffff&interchange=false&profanity=false&hide_remaster=false&bar_color=c7c7c7&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
 
 
 
@@ -9,7 +9,7 @@
 
 
  ㅤ
- <img src="https://yt3.ggpht.com/Fewd2dHt_L7v7oyY6I9IkmCNNGx-ZGozSl-Bu_UPXAQiClaw68cAhPHFbWf2fVD2q6kKQJepGW5Ivg=s800-nd-v1-rwa" width="250">
+ <img src="https://yt3.ggpht.com/Fewd2dHt_L7v7oyY6I9IkmCNNGx-ZGozSl-Bu_UPXAQiClaw68cAhPHFbWf2fVD2q6kKQJepGW5Ivg=s800-nd-v1-rwa" width="300">
 
 
 
