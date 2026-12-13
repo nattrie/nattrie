@@ -24,7 +24,7 @@
 
 
 <p align="center">
-${{\color{#919191}\texttt{call me nattrie, lacie or akebono}}}$<br>
+${{\color{#93979b}\texttt{call me nattrie, lacie or akebono}}}$<br>
 
 <p align="center">
 ${{\color{#bec1c6}\texttt{agender | she or any pronouns idm}}}$<br>
