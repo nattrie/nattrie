@@ -3,15 +3,16 @@
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31swni6knt4r5rizrnkx2okov4ti&cover_image=true&theme=novatorem&show_offline=true&background_color=ffffff&interchange=false&profanity=false&hide_remaster=false&bar_color=c2c2c2&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
 
 
-
 ![image](https://64.media.tumblr.com/acf3f21e78b710bf26de3d1011fd1a91/3759ddfb5b151c74-1f/s75x75_c1/3ca7acd35bb109613bd083964faf9831ac207020.gifv)  ㅤ[dni](https://rentry.co/donotinterestin)  ㅤ[byi](https://rentry.co/b4uinteresting) ㅤ[ata](https://nattrie.atabook.org/)
 
 
 
- ㅤ
- <img src="https://yt3.ggpht.com/Fewd2dHt_L7v7oyY6I9IkmCNNGx-ZGozSl-Bu_UPXAQiClaw68cAhPHFbWf2fVD2q6kKQJepGW5Ivg=s800-nd-v1-rwa" width="300">
+![image](https://64.media.tumblr.com/847c216556f675b5208eb7b67001edce/4f112a04d3dda404-18/s250x400/0b6fdf13000e8befb915681ed17ac3d39a1d6335.gifv)
 
-${{\color{#93979b}\texttt{call me nattrie, lacie or akebono}}}$<br>
+
+  <img src="https://64.media.tumblr.com/30365eb560dcee4391118a3abe8e08be/646180c309dd62e9-5d/s2048x3072/ecb2e602715102bc5b6e4a2b0f5a9f9a24cb6732.pnj" width="150">
+
+${{\color{#93979b}\texttt{⚞𓈒۫  ɳαƚƚɾιҽ　♡　αɳყ　  ༷  ۫    ι}}}$<br>
 
 
 <details>
