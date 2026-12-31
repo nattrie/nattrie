@@ -11,10 +11,11 @@
  ㅤ
  <img src="https://yt3.ggpht.com/Fewd2dHt_L7v7oyY6I9IkmCNNGx-ZGozSl-Bu_UPXAQiClaw68cAhPHFbWf2fVD2q6kKQJepGW5Ivg=s800-nd-v1-rwa" width="300">
 
+${{\color{#93979b}\texttt{call me nattrie, lacie or akebono}}}$<br>
 
 
 <details>
-<summary style="font-weight:600; color:#4db6ac; cursor:pointer;">⠀ ㅤ⠀ㅤ</summary>
+<summary style="font-weight:600; color:#4db6ac; cursor:pointer;">⠀ friends / oomfsㅤ!⠀ㅤ</summary>
  ㅤ
 
 ![image](https://64.media.tumblr.com/3b4e35a400db63ff8c31c2b4b86e4292/a7c14f6316f1dc85-31/s250x400/3fcc05375b3654c3eb01f25f13159e654e641fbe.pnj)
@@ -24,10 +25,4 @@
 
 
 <p align="center">
-${{\color{#93979b}\texttt{call me nattrie, lacie or akebono}}}$<br>
-
-<p align="center">
-${{\color{#bec1c6}\texttt{agender | she or any pronouns idm}}}$<br>
-
-<p align="center">
-${{\color{#bec1c6}\texttt{autistic . iwcare ,, i get mad easily}}}$<br>
+${{\color{#93979b}\texttt{@8r0T hi bro : D}}}$<br>
