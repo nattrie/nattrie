@@ -14,9 +14,11 @@
 
 ${{\color{#93979b}\texttt{⚞𓈒۫  ɳαƚƚɾιҽ　♡　αɳყ　  ༷  ۫    ι}}}$<br>
 
+${{\color{#93979b}\texttt{　   6ƚҽҽɳ　࣪⊹ ࣪ ˖　ƚαƙҽɳ　𓏳ಎ}}}$<br>
+
 
 <details>
-<summary style="font-weight:600; color:#4db6ac; cursor:pointer;">⠀ friends / oomfsㅤ!⠀ㅤ</summary>
+<summary style="font-weight:600; color:#4db6ac; cursor:pointer;">⠀ 𝐟яιєη∂ѕ !⠀ㅤ</summary>
  ㅤ
 
 ![image](https://64.media.tumblr.com/3b4e35a400db63ff8c31c2b4b86e4292/a7c14f6316f1dc85-31/s250x400/3fcc05375b3654c3eb01f25f13159e654e641fbe.pnj)
@@ -24,6 +26,4 @@ ${{\color{#93979b}\texttt{⚞𓈒۫  ɳαƚƚɾιҽ　♡　αɳყ　  ༷  ۫ 
 
 
 
-
-<p align="center">
-${{\color{#93979b}\texttt{@8r0T hi bro : D}}}$<br>
+${{\color{#919191}\texttt{oomfs :}}}$<br> [Brot](https://github.com/8r0T) , [Dark](https://github.com/d4rwinn) , [Tly](https://github.com/w-ivekiss) , [Lev](https://github.com/Levlev-art) , [Tuni](https://github.com/jp3g1) , [Tuni](https://github.com/jp3g1) , [Devestina](https://github.com/geometry-squared-arg)
