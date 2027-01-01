@@ -10,7 +10,13 @@
 ![image](https://64.media.tumblr.com/847c216556f675b5208eb7b67001edce/4f112a04d3dda404-18/s250x400/0b6fdf13000e8befb915681ed17ac3d39a1d6335.gifv)
 
 
-  <img src="https://64.media.tumblr.com/30365eb560dcee4391118a3abe8e08be/646180c309dd62e9-5d/s2048x3072/ecb2e602715102bc5b6e4a2b0f5a9f9a24cb6732.pnj" width="150">
+<img src="https://64.media.tumblr.com/454dd9500b9c0633580542cb2c9cf7a6/8a2a327700d0fa0b-bf/s2048x3072/fa34a02cd4a1197996dd58c215449cfcfc37c964.pnj" width="500">
+  ㅤ
+
+![image](https://64.media.tumblr.com/1578f54c55f8b4f39da564426883972f/30ed33ed3f0ee6ad-dc/s640x960/84373475e4f923790b149cc59a502bab6e9de02b.gifv)
+
+
+<div align="center">
 
 ${{\color{#93979b}\texttt{⚞𓈒۫  ɳαƚƚɾιҽ　♡　αɳყ　  ༷  ۫    ι}}}$<br>
 
